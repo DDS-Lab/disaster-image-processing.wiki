@@ -12,4 +12,7 @@ Deep Learning AMIs:
 https://docs.aws.amazon.com/dlami/latest/devguide/options.html
 
 
+Resizing Volumes on AWS:
+https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/console-modify.html
+https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/recognize-expanded-volume-linux.html
 
