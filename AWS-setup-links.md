@@ -19,6 +19,8 @@ https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/recognize-expanded-volume-li
 Starting a spot instance from command line. First need to create a .json spec file: 
 
 spot_spec.json
+
+```json
 {
   "ImageId": "ami-e580c79d",
   "KeyName": "dssg2018-ddd-keypair",
@@ -29,6 +31,7 @@ spot_spec.json
     "AvailabilityZone": "us-west-2a"
   }
 }
+```
 
 ```
 aws ec2 request-spot-instances --instance-count 1 --type "one-time" --spot-price 0.2 --launch-specification file://~/AWS/spot_spec.json --profile DSSG2018-ddd-team
