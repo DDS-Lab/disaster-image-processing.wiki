@@ -16,6 +16,8 @@ Resizing Volumes on AWS:
 https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/console-modify.html
 https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/recognize-expanded-volume-linux.html
 
+### Running spot instances
+
 Starting a spot instance from command line. First need to create a .json spec file: 
 
 spot_spec.json
