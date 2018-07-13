@@ -32,8 +32,16 @@ spot_spec.json
   }
 }
 ```
-
+Start instances:
 ```
 aws ec2 request-spot-instances --instance-count 1 --type "one-time" --spot-price 0.2 --launch-specification file://~/AWS/spot_spec.json --profile DSSG2018-ddd-team
 ```
-
+Check all active instances:
+```
+aws ec2 describe-spot-instance-requests  --filters "Name=state,Values=active" --profile DSSG2018-ddd-team
+```
+Calncel request:
+```
+aws ec2 cancel-spot-instance-requests --spot-instance-request-ids sir-vfag96kp  --profile DSSG2018-ddd-team
+```
+Cancelling request does not terminate the instances. The instances need to be cancelled separately!!!
