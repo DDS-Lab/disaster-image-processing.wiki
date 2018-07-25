@@ -16,6 +16,15 @@ Resizing Volumes on AWS:
 https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/console-modify.html
 https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/recognize-expanded-volume-linux.html
 
+### Configure Boto3
+
+`conda install boto3` or `pip install boto3`  
+  
+Run `aws configure` and fill in the requested information.  
+
+Open your `~/.aws/credentials` file and rename [default] to the profile name of your preference.
+
+
 ### Running spot instances
 
 Starting a spot instance from command line. First need to create a .json spec file: 
